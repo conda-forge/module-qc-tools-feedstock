@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: module-qc-tools
-  version: "2.9.6"
+  version: "2.10.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/module_qc_tools-${{ version }}.tar.gz
-  sha256: 2f74ceb6264ddcf008a4b8e0bed9ba7114584582cda12e9a8ac265ba23f2ac8a
+  sha256: f295dd33975740427658cabe252781b595e0f333ba4ffc24c8a9745983a1fe19
 
 build:
   number: 0
@@ -33,8 +33,8 @@ requirements:
     - tabulate
     - pre-commit
     - check-jsonschema
-    - module-qc-data-tools >=1.7.2
-    - module-qc-database-tools >=2.11.2
+    - module-qc-data-tools >=1.8.0
+    - module-qc-database-tools >=2.12.2
     - requests
     - typer >=0.18.0
     - rich
